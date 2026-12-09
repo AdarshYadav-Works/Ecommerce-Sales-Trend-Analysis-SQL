@@ -143,6 +143,22 @@ The saved `ResultsFolder` value may reference the author's computer. This is int
 
 ## Dataset attribution and reuse
 
-Source: Analytics Engineering, *Ecommerce Sales & Returns Dataset*, flat sales-lines practice pack (publisher currently lists flat pack v1.0.0). [Dataset page](https://www.analyticsengineering.com/datasets/ecommerce-sales).
+- **Source:** [Analytics Engineering – Ecommerce Sales & Returns Dataset](https://www.analyticsengineering.com/datasets/ecommerce-sales)
+- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+- **Dataset type:** Synthetic educational data
+- **Records:** 237,537 transaction lines
+- **Reporting period:** January 2023 – December 2025
 
-The publisher currently identifies the public dataset as [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Confirm the license included with the exact downloaded flat pack before redistributing the raw file; retain its attribution and license notice. If the license cannot be confirmed, provide the source link rather than the raw CSV. The analysis adds transformations, aggregations, documentation and dashboard visualizations; it does not modify the original raw records. The dataset license is separate from any license applied to the project code.
+The license was verified using the original README supplied with the downloaded dataset. The original transaction records remain unchanged.
+
+## Dataset extraction
+
+The original dataset is compressed to comply with GitHub's browser upload size limit.
+
+1. Download [sales_lines.zip](01_Dataset/sales_lines.zip).
+2. Extract the archive to obtain `sales_lines.csv`.
+3. Import the extracted CSV into SQL Server as `dbo.online_sales`.
+
+The archive preserves all 237,537 transaction records.
+
+Additional attribution details are available in [DATASET_ATTRIBUTION.md](01_Dataset/DATASET_ATTRIBUTION.md).
