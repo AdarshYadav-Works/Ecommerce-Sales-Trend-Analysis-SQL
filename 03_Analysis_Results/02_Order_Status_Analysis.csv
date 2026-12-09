@@ -1,0 +1,5 @@
+order_status,Total_Orders,Total_Revenue,Total_Profit,Order_Share_Pct
+completed,89114,54033377.13,27233615.67,89.11
+partially_refunded,5217,3100818.54,1561946.28,5.22
+cancelled,2976,1763658.48,892623.55,2.98
+refunded,2693,1585665.47,800938.76,2.69

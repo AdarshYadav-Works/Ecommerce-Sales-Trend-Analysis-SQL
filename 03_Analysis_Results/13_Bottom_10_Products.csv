@@ -1,0 +1,11 @@
+product_id,product_name,category,Units_Sold,Total_Orders,Total_Revenue,Total_Profit
+P00239,Beauty Item 0239,beauty,248,188,1494.41,353.61
+P01095,Home Item 1095,home,271,192,1669.81,580.39
+P00765,Home Item 0765,home,273,212,1852.09,528.04
+P00578,Electronics Item 0578,electronics,277,189,2258.91,704.94
+P00388,Outdoors Item 0388,outdoors,280,205,2290.48,912.88
+P00275,Beauty Item 0275,beauty,297,217,2310.28,1122.28
+P00207,Home Item 0207,home,304,219,2382.95,592.39
+P00169,Apparel Item 0169,apparel,248,187,2462.54,766.22
+P00472,Outdoors Item 0472,outdoors,278,208,2560.53,1189.99
+P00891,Home Item 0891,home,304,215,2584.84,824.68
